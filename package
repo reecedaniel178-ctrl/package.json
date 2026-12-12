@@ -1,0 +1,16 @@
+
+{
+  "name": "uwf-discord-presence",
+  "version": "1.0.0",
+  "description": "UWF Discord bot presence worker",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
